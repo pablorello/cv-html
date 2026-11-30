@@ -1814,6 +1814,7 @@ img[height] {
   overflow-x: hidden;
   position: relative;
   z-index: 101;
+  /* linea nueva */
 }
 
 .c-preloader {
