@@ -1,11 +1,12 @@
-<html lang="en" class="js-enabled nivo-lightbox-notouch" style="overscroll-behavior-x: none;"><head>
+<html lang="en"><head>
 
         <title>PR CV</title>
 
         <meta name="description" content="">
 
         <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no user-scalable=no, viewport-fit=cover">
+
         <meta http-equiv="x-ua-compatible" content="ie=edge">
 
         <!-- Google Font: Lato -->
@@ -18,6 +19,9 @@
         <!-- Nivo Lightbox-->
         <link rel="stylesheet" href="./styles/nivo-lightbox.css">
         <link rel="stylesheet" href="./styles/default.css">
+
+        <!-- Stars BG -->
+         <link rel="stylesheet" href="stars/style.css">
 
         <!-- Main CSS -->
         <link rel="stylesheet" href="./styles/main.css">
@@ -44,16 +48,16 @@
         <!-- Main JS -->
         <script src="./scripts/main.js"></script>
 
-    <style>[_nghost-ng-c1767231887]{font-family:Open Sans,sans-serif;color:#121212}</style></head>
+</head>
 
-    <body style="overscroll-behavior-x: none;" cz-shortcut-listen="true" class="scroll-color">
+    <body cz-shortcut-listen="true" class="scroll-color">
+         <canvas></canvas>
 
-        <div class="c-preloader js-preloader" style="display: none;">
+        <div class="c-preloader js-preloader">
             <div class="c-preloader__spinner t-preloader__spinner"></div>
         </div>
 
-        <div class="c-main-container js-main-container" style="display: block;">
-            
+        <div class="c-main-container js-main-container">
             <section class="o-section o-section--header t-section t-section--header">
                 <div class="c-header">
 
@@ -67,7 +71,7 @@
                                 <div class="c-header__inner-header">
 
                                     <div class="c-header__avatar">
-                                        <div class="a-header c-avatar in-view" data-sr-id="2" style="visibility: visible;  -webkit-transform: translateY(0) scale(1); opacity: 1;transform: translateY(0) scale(1); opacity: 1;-webkit-transition: all, -webkit-transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; transition: all, transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; ">
+                                        <div class="a-header c-avatar in-view" data-sr-id="2">
                                             <img class="c-avatar__img dense-image dense-ready" src="./images/avatar-2x.jpeg" alt="">
                                         </div><!-- /c-avatar -->
                                     </div><!-- /c-header-avatar -->
@@ -77,25 +81,22 @@
 
                             <div class="o-section__content c-header__content t-section__content">
                                 <div class="c-header__inner-content">
-
                                     <div class="c-header__top">
-
                                         <div class="c-header__brand">
-
                                             <div class="c-brand">
                                                 <h1 class="c-brand__title t-title animate_showing">
                                                     <span class="c-brand__sizer">
-                                                        <span class="a-header-1 c-brand__first-word t-title__first-word in-view" data-sr-id="3" style="visibility: visible;  -webkit-transform: translateY(0) scale(1); opacity: 1;transform: translateY(0) scale(1); opacity: 1;-webkit-transition: all, -webkit-transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; transition: all, transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; ">
+                                                        <span class="a-header-1 c-brand__first-word t-title__first-word in-view" data-sr-id="3">
                                                             Pablo
                                                         </span>
-                                                        <span class="a-header-2 c-brand__second-word t-title__second-word in-view" data-sr-id="4" style="visibility: visible;  -webkit-transform: translateY(0) scale(1); opacity: 1;transform: translateY(0) scale(1); opacity: 1;-webkit-transition: all, -webkit-transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; transition: all, transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; ">
+                                                        <span class="a-header-2 c-brand__second-word t-title__second-word in-view" data-sr-id="4">
                                                             Rello
                                                         </span>
                                                     </span>
                                                 </h1>
-                                                <h2 class="a-header-3 c-brand__sub-title t-sub-title in-view" data-sr-id="5" style="visibility: visible;  -webkit-transform: translateY(0) scale(1); opacity: 1;transform: translateY(0) scale(1); opacity: 1;-webkit-transition: all, -webkit-transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; transition: all, transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; ">
+                                                <h2 class="a-header-3 c-brand__sub-title t-sub-title in-view" data-sr-id="5">
                                                     <span class="c-brand__sizer">
-                                                        Interface Design <span>/</span> Development <span>/</span> Front-end <span>/</span> Video Editing
+                                                        Interface Design <span class="yellow">/</span> Development <span class="yellow">/</span> Front-end <span class="yellow">/</span> Video Editing
                                                     </span>
                                                 </h2>
                                             </div><!-- /c-brand -->
@@ -103,13 +104,13 @@
                                         </div><!-- /c-header__brand -->
 
                                         <ul class="c-header__social-buttons c-social-buttons">
-                                            <li class=" a-header-4 in-view" data-sr-id="6" style="visibility: visible;  -webkit-transform: translateY(0) scale(1); opacity: 1;transform: translateY(0) scale(1); opacity: 1;-webkit-transition: all, -webkit-transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; transition: all, transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; ">
+                                            <li class=" a-header-4 in-view" data-sr-id="6" >
                                                 <a href="" target="_blank" class="c-social-button t-social-button">
                                                     <i class="fab fa-lg fa-facebook-f in-view"></i>
                                                 </a>
                                             </li>
                                             
-                                            <li class="a-header-5 in-view" data-sr-id="8" style="visibility: visible;  -webkit-transform: translateY(0) scale(1); opacity: 1;transform: translateY(0) scale(1); opacity: 1;-webkit-transition: all, -webkit-transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; transition: all, transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; ">
+                                            <li class="a-header-5 in-view" data-sr-id="8">
                                                 <a href="https://twitter.com/pablorello" target="_blank" class="c-social-button t-social-button">
                                                     <i class="fab fa-lg fa-twitter in-view"></i>
                                                 </a>
@@ -120,12 +121,12 @@
 
                                     <div class="c-header__contact">
 
-                                        <hr class="a-header-6 c-header__contact-divider in-view" data-sr-id="9" style="visibility: visible;  -webkit-transform: translateY(0) scale(1); opacity: 1;transform: translateY(0) scale(1); opacity: 1;-webkit-transition: all, -webkit-transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; transition: all, transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; ">
+                                        <hr class="a-header-6 c-header__contact-divider in-view" data-sr-id="9" >
 
                                         <div class="o-grid">
 
                                             <div class="o-grid__col-md-3 o-grid__col-sm-6">
-                                                <div class="a-header-7 o-content in-view" data-sr-id="10" style="visibility: visible;  -webkit-transform: translateY(0) scale(1); opacity: 1;transform: translateY(0) scale(1); opacity: 1;-webkit-transition: all, -webkit-transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; transition: all, transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; ">
+                                                <div class="a-header-7 o-content in-view" data-sr-id="10">
                                                     <div class="o-content__body">
                                                         <h4></h4>
                                                         <address>
@@ -138,7 +139,7 @@
                                             </div><!-- /o-grid__col -->
 
                                             <div class="o-grid__col-md-3 o-grid__col-sm-6">
-                                                <div class="a-header-8 o-content in-view" data-sr-id="11" style="visibility: visible;  -webkit-transform: translateY(0) scale(1); opacity: 1;transform: translateY(0) scale(1); opacity: 1;-webkit-transition: all, -webkit-transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; transition: all, transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; ">
+                                                <div class="a-header-8 o-content in-view" data-sr-id="11" >
                                                     <div class="o-content__body">
                                                         <h4>Tel.</h4>
                                                         <p>
@@ -149,7 +150,7 @@
                                             </div><!-- /o-grid__col -->
 
                                             <div class="o-grid__col-md-3 o-grid__col-sm-6">
-                                                <div class="a-header-9 o-content in-view" data-sr-id="12" style="visibility: visible;  -webkit-transform: translateY(0) scale(1); opacity: 1;transform: translateY(0) scale(1); opacity: 1;-webkit-transition: all, -webkit-transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; transition: all, transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; ">
+                                                <div class="a-header-9 o-content in-view" data-sr-id="12">
                                                     <div class="o-content__body">
                                                         <a href="#" target="_blank" class="t-link-container">
                                                             <h4>Web</h4>
@@ -164,13 +165,13 @@
                                             </div><!-- /o-grid__col -->
 
                                             <div class="o-grid__col-md-3 o-grid__col-sm-6">
-                                                <div class="a-header-10 o-content in-view" data-sr-id="13" style="visibility: visible;  -webkit-transform: translateY(0) scale(1); opacity: 1;transform: translateY(0) scale(1); opacity: 1;-webkit-transition: all, -webkit-transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; transition: all, transform 1.2s ease 0.7s, opacity 1.2s ease 0.7s; ">
+                                                <div class="a-header-10 o-content in-view" data-sr-id="13">
                                                     <div class="o-content__body">
                                                         <a href="#" target="_blank" class="t-link-container">
                                                             <h4>Email</h4>
                                                             <p>
                                                                 <span class="t-link-container__item--blended">
-                                                                    hello@example.com
+                                                                    pablorello@gmail.com
                                                                 </span>
                                                             </p>
                                                         </a><!-- /o-link-container -->
@@ -233,12 +234,6 @@
                 </div><!-- /o-container -->
 
             </section><!-- /o-section -->
-
-
-
-            <!-- ################################ -->
-            <!-- ########## EXPERTISE ########### -->
-            <!-- ################################ -->
             
             <section class="o-section t-section">
 
@@ -367,12 +362,6 @@
                 </div><!-- /o-container -->
 
             </section><!-- /o-section -->
-
-
-
-            <!-- ################################ -->
-            <!-- ############ SKILLS ############ -->
-            <!-- ################################ -->
             
             <section class="o-section t-section">
 
@@ -547,15 +536,7 @@
 
                     </div><!-- /o-section__container -->
                 </div><!-- /o-container -->
-
-            </section><!-- /o-section -->
-
-
-
-            <!-- ################################ -->
-            <!-- ########## EXPERIENCE ########## -->
-            <!-- ################################ -->
-            
+            </section><!-- /o-section -->            
             <section class="o-section t-section">
 
                 <div class="o-section__header-bg t-section__header"></div>
@@ -668,12 +649,6 @@
                 </div><!-- /o-container -->
 
             </section><!-- /o-section -->
-
-
-
-            <!-- ################################ -->
-            <!-- ########### EDUCATION ########## -->
-            <!-- ################################ -->
             
             <section class="o-section t-section">
 
@@ -733,16 +708,16 @@
                                             <div class="o-grid">
                                                 <div class="o-grid__col-md-5">
                                                     <div class="c-work__timeframe">
-                                                        2003 – 2008
+                                                        2007 – 2011
                                                     </div>
                                                     <h3 class="c-work__heading">
-                                                        Ninsei University
+                                                        Universidad Autonoma Metropolitana | Campus Xochimilco
                                                     </h3>
                                                     <h4 class="c-work__title">
-                                                        Bachelor of Computer Science
+                                                        Diseño de la Comunicación Visual
                                                     </h4>
                                                     <div class="c-work__location">
-                                                        Tokyo, Japan
+                                                        CDMX, México
                                                     </div>
                                                 </div>
                                                 <div class="o-grid__col-md-7">
@@ -1306,7 +1281,7 @@
                                                     <h4>Email</h4>
                                                     <p>
                                                         <span class="t-link-container__item--blended">
-                                                            hello@example.com
+                                                            pablorello@gmail.com
                                                         </span>
                                                     </p>
                                                 </a><!-- /o-link-container -->
@@ -1327,10 +1302,10 @@
                                                 <div class="o-content__body">
                                                     <h1 class="c-brand__title t-title">
                                                         <span class="c-brand__sizer c-brand__sizer--sm">
-                                                            <span class="a-footer-1 c-brand__first-word t-title__first-word in-view" data-sr-id="15" style="visibility: visible;  -webkit-transform: scale(1); opacity: 1;transform: scale(1); opacity: 1;-webkit-transition: all, -webkit-transform 1.5s ease 0s, opacity 1.5s ease 0s; transition: all, transform 1.5s ease 0s, opacity 1.5s ease 0s; ">
+                                                            <span class="a-footer-1 c-brand__first-word t-title__first-word in-view" data-sr-id="15">
                                                                 Pablo
                                                             </span>
-                                                            <span class="a-footer-2 c-brand__second-word t-title__second-word in-view" data-sr-id="16" style="visibility: visible;  -webkit-transform: scale(1); opacity: 0;transform: scale(1); opacity: 1;">
+                                                            <span class="a-footer-2 c-brand__second-word t-title__second-word in-view" data-sr-id="16">
                                                                 Rello
                                                             </span>
                                                         </span>
@@ -1341,13 +1316,13 @@
                                         </div><!-- /c-footer__brand -->
 
                                         <ul class="c-footer__social-buttons c-social-buttons o-content__body">
-                                            <li class="a-footer-3 in-view" data-sr-id="17" style="visibility: visible;  -webkit-transform: scale(1); opacity: 1;transform: scale(1); opacity: 1;">
+                                            <li class="a-footer-3 in-view" data-sr-id="17" >
                                                 <a href="https://www.facebook.com/RuvenThemes/" target="_blank" class="c-social-button t-social-button">
                                                     <i class="fab fa-lg fa-facebook-f in-view"></i>
                                                 </a>
                                             </li>
                                             
-                                            <li class="a-footer-4 in-view" data-sr-id="19" style="visibility: visible;  -webkit-transform: scale(1); opacity: 0;transform: scale(1); opacity: 1;">
+                                            <li class="a-footer-4 in-view" data-sr-id="19" >
                                                 <a href="https://twitter.com/_Ruven" target="_blank" class="c-social-button t-social-button">
                                                     <i class="fab fa-lg fa-twitter in-view"></i>
                                                 </a>
@@ -1367,7 +1342,14 @@
 
 
         </div><!-- /c-main-container -->
+       
 
     
 
-</body><app-ls-content ng-version="22.1.1"></app-ls-content></html>
+</body>
+<!--app-ls-content ng-version="22.1.1"></app-ls-content-->
+<footer>
+       <!-- Stars BG -->
+         <script src="stars/script.js"></script>
+</footer>
+</html>

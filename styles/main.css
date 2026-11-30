@@ -6,7 +6,7 @@
  *    without disabling user zoom.
  */
 html {
-  background-color: #eb5e28;
+  background-color: #fbff12;
   font-family: sans-serif;
   /* 1 */
   -ms-text-size-adjust: 100%;
@@ -1812,6 +1812,8 @@ img[height] {
 
 .c-main-container {
   overflow-x: hidden;
+  position: relative;
+  z-index: 101;
 }
 
 .c-preloader {
@@ -1822,6 +1824,8 @@ img[height] {
       align-items: center;
   text-align: center;
   height: 100%;
+  z-index: 102;
+  position: relative;
 }
 
 .js-enabled .c-preloader {
@@ -2234,7 +2238,7 @@ img[height] {
 }
 
 .a-progress-bar.in-view {
-  transition: width 1.4s ease-in-out .5s;
+  transition: width 1.4s ease-in-out .5s, background .3s ease .5s;
 }
 
 .fa-lg {

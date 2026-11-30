@@ -80,6 +80,7 @@ function setup_progress_bar_animation()
     });
 
     $window.trigger('scroll');
+     console.log('barritas');
 
 }
 
@@ -93,7 +94,8 @@ function setup_dense()
             'glue': '@'
         });
 
-    }
+    };
+     console.log('dense');
 }
 
 
@@ -129,7 +131,8 @@ function setup_scrollreveal()
         sr.reveal('.animate_showing', header_config, default_delay);
        // sr.reveal('.a-header, .a-header-1, .a-header-2, .a-header-3, .a-header-4, .a-header-5, .a-header-6, .a-header-7, .a-header-8, .a-header-9, .a-header-10', header_config, default_delay);
         //sr.reveal('.a-footer-1, .a-footer-2, .a-footer-3, .a-footer-4', footer_config, default_delay);
-    }
+    };
+    console.log('scrol reveal');
 }
 
 
@@ -171,8 +174,8 @@ function setup_nivo_lightbox()
                 // Remove title to prevent tooltip from showing
                 $selector.attr('title', '');
             },
-            errorMessage: 'The requested content cannot be loaded. Please try again later.' // Error message when content can't be loaded
+            errorMessage: 'Aquí iba algo cool :(' // Error message when content can't be loaded
         });
 
-    }
+    };
 }
