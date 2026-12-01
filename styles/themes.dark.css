@@ -7,7 +7,8 @@ body {
   color: #ccc5b9;
 }
 
-p {
+p,
+.glowing-text{
   color: #ccc5b9;
   text-shadow: 
     0 0 30px #ccc5b9,
@@ -46,7 +47,8 @@ h6 {
 a,
 .t-link-container .t-link-container__item,
 .t-link-container:hover .t-link-container__item--blended,
-.c-brand__sizer span.yellow {
+.c-brand__sizer span.yellow,
+.c-work__heading {
   color: #fbff12;
 }
 
@@ -131,8 +133,7 @@ hr,
 
 /* Social Buttons */
 .t-social-button {
-  background: #3f4040;
-  border-color: #3f4040;
+  padding: 10px;
 }
 
 .t-social-button .fas,

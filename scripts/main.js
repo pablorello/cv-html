@@ -24,7 +24,7 @@ function randomHslColor() {
 
 window.addEventListener("scroll", () => {
   if (Math.abs(window.scrollY - lastScrollY) > 10) {
-    $('.t-link-container__item').css("color",randomHslColor() );
+    $('.o-section__heading').css("color",randomHslColor() );
     $('.t-primary-bg').css("background", randomHslColor() );
     lastScrollY = window.scrollY;
   }
@@ -35,7 +35,6 @@ window.addEventListener("scroll", () => {
     $(window).load(function() {
         $(".js-preloader").fadeOut(800, function() {
             $(".js-main-container").fadeIn(800);
-
             setup_scrollreveal();
             setup_progress_bar_animation();
         });
@@ -47,7 +46,6 @@ window.addEventListener("scroll", () => {
 
 function setup_progress_bar_animation()
 {
-    console.log('progress bar 1');
     var $animation_elements = $("[class*='a-']");
     var $window = $(window);
 
@@ -107,30 +105,32 @@ function setup_scrollreveal()
 
         window.sr =  ScrollReveal();
 
-        var default_config = {
-            duration: 800,
-            delay: 120,
-            easing: 'ease',
-            scale: 1.5,
+       var default_config = {
+            easing: 'ease-in-out',
+            scale: 1,
             mobile: true,
-            distance: '20px',
-            origin: 'bottom',
-            interval: 150
+            opacity: 0.2
         };
-        var header_config = $.extend(false, default_config, {
-            duration: 1200,
-            delay: 700
+        var top = $.extend(true, default_config, {
+            duration: 600,
+            delay: 150,
+            distance: '50%',
+             origin: 'bottom',
+           
+                
         });
-        var footer_config = $.extend(false, default_config, {
-            duration: 1500,
-            distance: 0,
-            viewOffset: {top: 0, right: 0, bottom: 100, left: 0}
+        var avatar = $.extend(false, default_config, {
+            duration: 1000,
+            distance: '60px',
+            origin: 'left',
+            viewOffset: {top: 0, right: 0, bottom: 0, left: 0}
         });
 
-        var default_delay = 275;
-        sr.reveal('.animate_showing', header_config, default_delay);
-       // sr.reveal('.a-header, .a-header-1, .a-header-2, .a-header-3, .a-header-4, .a-header-5, .a-header-6, .a-header-7, .a-header-8, .a-header-9, .a-header-10', header_config, default_delay);
-        //sr.reveal('.a-footer-1, .a-footer-2, .a-footer-3, .a-footer-4', footer_config, default_delay);
+        var default_delay = 175;
+
+        sr.reveal('.effect__name', top, default_delay);
+        sr.reveal('.c-header__avatar', avatar, default_delay);
+
     };
     console.log('scrol reveal');
 }

@@ -556,7 +556,7 @@ hr {
 ul,
 ol,
 dd {
-  margin-left: 3.5rem;
+  margin-left: 1.5rem;
   padding: 0;
 }
 
@@ -2134,7 +2134,7 @@ img[height] {
   font-size: .8rem !important;
   line-height: 2.7 !important;
   border-radius: 2px;
-  border: 2px solid;
+  align-items: center;
 }
 
 @media (min-width: 1200px) {
@@ -2154,6 +2154,10 @@ img[height] {
 
 .c-social-buttons li {
   margin-right: 6px;
+  border-color: #fbff12;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 5px;
 }
 
 .c-social-buttons li:last-child {
